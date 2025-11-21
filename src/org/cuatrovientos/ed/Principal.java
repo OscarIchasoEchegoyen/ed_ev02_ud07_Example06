@@ -6,6 +6,7 @@ public class Principal {
 		// TODO Auto-generated method stub
 		
 		System.out.println("Cuatrovientos rules");
+		System.out.println("Welcome to the Jungle");
 	}
 
 }
